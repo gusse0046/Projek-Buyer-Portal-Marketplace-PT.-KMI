@@ -1,0 +1,118 @@
+
+**** Log file opened at 2025-12-08 21:15:16.974919 UTC+07:00 (SE Asia Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 15
+Compilation date          : Nov  1 2024 23:51:57
+CPIC library              : 754.2024.07.29 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 419
+Current working directory : C:\laragon\www\email-pdf-processor\public
+Program                   : php
+Process ID                : 16124
+User                      : user
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 154 Step 4)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : DESKTOP-0Q39P9P
+IP address                : 192.168.100.83
+IPv6 address              : fe80::21a4:7695:98a6:f2f
+Global trace level        : 0
+
+2025-12-08 21:15:16.978067 [14640] >> Info entry
+	Did not find config file C:\laragon\www\email-pdf-processor\public\sapnwrfc.ini.
+2025-12-08 21:15:43.417666 [14640] >> Error entry
+	[Handle: 2883786412128	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '192.168.254.156:3301' not reached
+TIME        Mon Dec  8 21:15:43 2025
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      D:/depot/bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3458
+DETAIL      NiPConnect2: 192.168.254.156:3301
+SYSTEM CALL connect
+ERRNO       10060
+ERRNO TEXT  WSAETIMEDOUT: Connection timed out
+COUNTER     2
+
+
+**** Log file opened at 2025-12-09 07:18:30.743228 UTC+07:00 (SE Asia Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 15
+Compilation date          : Nov  1 2024 23:51:57
+CPIC library              : 754.2024.07.29 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 419
+Current working directory : C:\laragon\www\email-pdf-processor\public
+Program                   : php
+Process ID                : 16256
+User                      : user
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 154 Step 4)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : DESKTOP-0Q39P9P
+IP address                : 192.168.16.139
+IPv6 address              : fe80::21a4:7695:98a6:f2f
+Global trace level        : 0
+
+2025-12-09 07:18:30.734021 [17004] >> Info entry
+	throwRfcErrorMsg called at:
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE0FFD59B0: sapnwrfc.dll!RfcOpenConnection(Error in SymSetContext(): 50)
+???	0x7FFE5BF0EE10: php8ts.dll!zend_ast_destroy(Error in SymSetContext(): 50)
+	0x7FFE5BF191C0: php8ts.dll!execute_ex(Error in SymSetContext(): 50)
+	0x7FFE5BF174D0: php8ts.dll!zend_execute(Error in SymSetContext(): 50)
+	0x7FFE5BF17060: php8ts.dll!zend_execute_scripts(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FFEE10DE8C0: KERNEL32.DLL!BaseThreadInitThunk(Error in SymSetContext(): 50)
+	0x7FFEE286C510: ntdll.dll!RtlUserThreadStart(Error in SymSetContext(): 50)
+
+2025-12-09 07:18:31.087816 [17004] >> Error entry
+	[Handle: 2331065652512	ConvID: 71338383	Target: kmiqas	SysID: QAS	SysNr: 01	User: abaper01	Client: 100	Language: E	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Client 100 is not available in this system
+2025-12-09 07:39:24.338026 [17004] >> Info entry
+	throwRfcErrorMsg called at:
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE100196B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFE0FFD59B0: sapnwrfc.dll!RfcOpenConnection(Error in SymSetContext(): 50)
+???	0x7FFE5BF0EE10: php8ts.dll!zend_ast_destroy(Error in SymSetContext(): 50)
+	0x7FFE5BF191C0: php8ts.dll!execute_ex(Error in SymSetContext(): 50)
+	0x7FFE5BF174D0: php8ts.dll!zend_execute(Error in SymSetContext(): 50)
+	0x7FFE5BF17060: php8ts.dll!zend_execute_scripts(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FF6B6C41380: php.exe!sapi_cli_single_write(Error in SymSetContext(): 50)
+	0x7FFEE10DE8C0: KERNEL32.DLL!BaseThreadInitThunk(Error in SymSetContext(): 50)
+	0x7FFEE286C510: ntdll.dll!RtlUserThreadStart(Error in SymSetContext(): 50)
+
+2025-12-09 07:39:24.360009 [17004] >> Error entry
+	[Handle: 2331065652512	ConvID: 72611388	Target: kmiqas	SysID: QAS	SysNr: 01	User: abaper01	Client: 100	Language: E	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Client 100 is not available in this system

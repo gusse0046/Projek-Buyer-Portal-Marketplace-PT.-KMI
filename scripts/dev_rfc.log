@@ -1,0 +1,208 @@
+
+**** Log file opened at 2025-12-10 10:43:35.972647 UTC+07:00 (SE Asia Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 15
+Compilation date          : Nov  1 2024 23:51:57
+CPIC library              : 754.2024.07.29 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 419
+Current working directory : C:\laragon\www\email-pdf-processor\scripts
+Program                   : python
+Process ID                : 17500
+User                      : user
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 154 Step 4)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : DESKTOP-0Q39P9P
+IP address                : 192.168.16.139
+IPv6 address              : fe80::21a4:7695:98a6:f2f
+Global trace level        : 0
+
+2025-12-10 10:43:35.976224 [12052] >> Info entry
+	Did not find config file C:\laragon\www\email-pdf-processor\scripts\sapnwrfc.ini.
+2025-12-10 10:43:36.439108 [12052] >> Info entry
+	throwRfcErrorMsg called at:
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF16FC59B0: sapnwrfc.dll!RfcOpenConnection(Error in SymSetContext(): 50)
+?????????	0x7FFEA9715610: python310.dll!PyType_GenericNew(Error in SymSetContext(): 50)
+	0x7FFEA9777A8C: python310.dll!PyObject_Call(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEA9777C9C: python310.dll!PyVectorcall_Call(Error in SymSetContext(): 50)
+	0x7FFEA9777A8C: python310.dll!PyObject_Call(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEA972A8E8: python310.dll!PyObject_FastCallDictTstate(Error in SymSetContext(): 50)
+	0x7FFEA980ED54: python310.dll!PyObject_Call_Prepend(Error in SymSetContext(): 50)
+	0x7FFEA980EBE4: python310.dll!PyLong_AsVoidPtr(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEA9715610: python310.dll!PyType_GenericNew(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEA971C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEA9777C9C: python310.dll!PyVectorcall_Call(Error in SymSetContext(): 50)
+	0x7FFEA9777A8C: python310.dll!PyObject_Call(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEA9721590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEA971E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+
+2025-12-10 10:43:36.644306 [12052] >> Error entry
+	[Handle: 2225258887120	ConvID: 72508012	Target: kmiprd	SysID: PRD	SysNr: 01	User: abaper02	Client: 300	Language: E	Codepage: 4103]
+	RfcLogonException: Key: RFC_LOGON_FAILURE, Code: RFC_LOGON_FAILURE, Message: Name or password is incorrect (repeat logon)
+
+**** Log file opened at 2025-12-10 11:21:44.821178 UTC+07:00 (SE Asia Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 15
+Compilation date          : Nov  1 2024 23:51:57
+CPIC library              : 754.2024.07.29 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 419
+Current working directory : C:\laragon\www\email-pdf-processor\scripts
+Program                   : python
+Process ID                : 18076
+User                      : user
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 154 Step 4)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : DESKTOP-0Q39P9P
+IP address                : 192.168.16.139
+IPv6 address              : fe80::21a4:7695:98a6:f2f
+Global trace level        : 0
+
+2025-12-10 11:21:44.816126 [11896] >> Info entry
+	throwRfcErrorMsg called at:
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF170096B0: sapnwrfc.dll!RfcSetAbapObjectByIndex(Error in SymSetContext(): 50)
+	0x7FFF16FCC210: sapnwrfc.dll!RfcInvoke(Error in SymSetContext(): 50)
+??????	0x7FFEAAA6E1C4: python310.dll!Py_gitversion(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEAA997C9C: python310.dll!PyVectorcall_Call(Error in SymSetContext(): 50)
+	0x7FFEAA997A8C: python310.dll!PyObject_Call(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEAA94A8E8: python310.dll!PyObject_FastCallDictTstate(Error in SymSetContext(): 50)
+	0x7FFEAAA2ED54: python310.dll!PyObject_Call_Prepend(Error in SymSetContext(): 50)
+	0x7FFEAAA2EBE4: python310.dll!PyLong_AsVoidPtr(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEAA935610: python310.dll!PyType_GenericNew(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93E120: python310.dll!PyFunction_Vectorcall(Error in SymSetContext(): 50)
+	0x7FFEAA93C940: python310.dll!Py_NewReference(Error in SymSetContext(): 50)
+	0x7FFEAA997C9C: python310.dll!PyVectorcall_Call(Error in SymSetContext(): 50)
+	0x7FFEAA997A8C: python310.dll!PyObject_Call(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+	0x7FFEAA941590: python310.dll!PyEval_EvalFrameDefault(Error in SymSetContext(): 50)
+	0x7FFEAA93FAD0: python310.dll!Py_CheckFunctionResult(Error in SymSetContext(): 50)
+
+2025-12-10 11:21:44.957786 [11896] >> Error entry
+	[Handle: 2649599224240	ConvID: 74635053	Target: kmiprd	SysID: PRD	SysNr: 01	User: BASIS	Client: 300	Language: E	Codepage: 4103]
+	RfcSystemException: Key: CALL_FUNCTION_NOT_REMOTE, Code: RFC_ABAP_RUNTIME_FAILURE, Message: Function module "Z_FM_CREATE_SO" cannot be used for 'remote' calls.
+
+**** Log file opened at 2025-12-10 14:45:02.954573 UTC+07:00 (SE Asia Standard Time), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 15
+Compilation date          : Nov  1 2024 23:51:57
+CPIC library              : 754.2024.07.29 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 419
+Current working directory : C:\laragon\www\email-pdf-processor\scripts
+Program                   : python
+Process ID                : 17592
+User                      : user
+Hardware                  : PC with Windows NT 8x AMD64 Level 6 (Mod 154 Step 4)
+Binary Type               : 64bit
+Operating_system          : Windows NT 10.0
+Hostname                  : DESKTOP-0Q39P9P
+IP address                : 192.168.16.139
+IPv6 address              : fe80::21a4:7695:98a6:f2f
+Global trace level        : 0
+
+2025-12-10 14:45:02.944256 [07476] >> Error entry
+	[Handle: 2024845164560	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       connection to partner '192.168.254.154:3301' broken
+TIME        Wed Dec 10 14:45:02 2025
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -6
+MODULE      D:/depot/bas/754_REL/src/krn/si/gw/gwxx.c
+LINE        1179
+DETAIL      NiIRead: P=192.168.254.154:3301; L=10.207.37.102:63791
+SYSTEM CALL GwRead
+ERRNO       10054
+ERRNO TEXT  WSAECONNRESET: Connection reset by peer
+COUNTER     2
+
